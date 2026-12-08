@@ -1,0 +1,57 @@
+name: Bug report
+description: Autobhop does not work, or jumps are mistimed
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please fill in the details below so the problem can be reproduced.
+
+        **Security note:** never download or run files that other people attach in issues or comments. Only use the program from the Releases page.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens?
+      description: Describe the problem. What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Autobhop version
+      placeholder: e.g. v2.1, or the commit you built from
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: FPS and fps_max
+      placeholder: e.g. around 60 FPS, fps_max 60
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer
+      options:
+        - Direct3D 9 (default)
+        - Vulkan (-vulkan)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: launch-options
+    attributes:
+      label: Steam launch options
+      placeholder: e.g. -novid -vulkan
+  - type: textarea
+    id: console
+    attributes:
+      label: Console output
+      description: Copy the text shown in the program's console window, if any.
+      render: text
+  - type: textarea
+    id: other
+    attributes:
+      label: Other software
+      description: Mods, overlays (Discord, Steam, crosshair tools), anything else that might be relevant.
